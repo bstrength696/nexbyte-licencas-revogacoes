@@ -1,0 +1,16 @@
+{
+  "v": 1,
+  "atualizado": "2026-12-13T21:11:39Z",
+  "produtos": {
+    "coresys": {
+      "arquivo": "revogacoes-coresys.json",
+      "kid": "e3a8916fcb35",
+      "publica_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA494kZbL0urL8GVuZqkzqDzF3jXPfBkKELmUoWIPhuxE=\n-----END PUBLIC KEY-----\n"
+    },
+    "nexnfs-e": {
+      "arquivo": "revogacoes-nexnfse.json",
+      "kid": "1228b86aed4e",
+      "publica_pem": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEA5VN4Y3APteXN7IYqZbTmmvgPURQWxRp9AL79P3TyxUk=\n-----END PUBLIC KEY-----\n"
+    }
+  }
+}
